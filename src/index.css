@@ -1,0 +1,23 @@
+/* src/index.css */
+
+/* Resets the default margin and padding on the page */
+body {
+  margin: 0;
+  padding: 0;
+
+  /* Set the background to black */
+  background-color: black;
+
+  /* Ensure the body fills the entire browser window */
+  min-height: 100vh;
+
+  /* Use Flexbox to center the content horizontally and vertically */
+  display: flex;
+  justify-content: center; /* Center horizontally */
+  align-items: center;    /* Center vertically */
+}
+
+/* Optional: Improve text rendering for all elements */
+* {
+  box-sizing: border-box;
+}
