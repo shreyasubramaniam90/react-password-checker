@@ -81,7 +81,7 @@ function App() {
         gap: '15px'
       }}
     >
-      <h1 style={{ textAlign: 'center', marginBottom: '10px' }}>Password Checker</h1>
+      <h1 style={{ textAlign: 'center', marginBottom: '10px' }}>Password Strength Checker</h1>
 
       {/* 1. Input Group with Visibility Toggle */}
       <div style={{ position: 'relative', display: 'flex' }}>
